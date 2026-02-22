@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pixel Calm</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/normalize.css">
+  <link rel="stylesheet" href="./css/style.css">
+  <script defer src="./js/levels.js"></script>
+  <script defer src="./js/game.js"></script>
+  <script defer src="./js/app.js"></script>
+  <!-- <script defer src="./js/screen.js"></script>
+  <script defer src="./js/storage.js"></script> -->
+</head>
+
+<body>
+  <div class="app flex">
+    <header class="header flex">
+      <div class="user">
+        <ul class="user__nav flex">
+          <li class="user__star flex">
+            <img src="./img/main_menu/full-star.svg" alt="Звезды-очки игрока">
+            <span class="user__star-count">9999</span>
+          </li>
+          <li class="flex">
+            <figure class="user__avatar flex">
+              <img src="./img/main_menu/user_avatar.png" alt="Автар игрока">
+              <figcaption><span class="user__name">Player name</span></figcaption>
+            </figure>
+          </li>
+        </ul>
+      </div>
+
+    </header>
+    <main class="main flex">
+
+      <section class="screen screen--menu">
+        <h1 class="logo">
+          <span>P</span>
+          <span>I</span>
+          <span>X</span>
+          <span>E</span>
+          <span>L</span>
+          <span>&nbsp;</span>
+          <span>C</span>
+          <span>A</span>
+          <span>L</span>
+          <span>M</span>
+        </h1>
+        <ul class="main__menu">
+          <li class="main__menu-item">
+            <button data-action="play" class="main__menu-btn btn-reset">Играть</button>
+          </li>
+          <li class="main__menu-item">
+            <button data-action="levels" class="main__menu-btn btn-reset">Уровни</button>
+          </li>
+          <li class="main__menu-item">
+            <button data-action="settings" class="main__menu-btn btn-reset">Настройки</button>
+          </li>
+          <li class="main__menu-item">
+            <button data-action="exit" class="main__menu-btn btn-reset">Выход</button>
+          </li>
+        </ul>
+      </section>
+      <section class="screen screen--categories hidden"></section>
+      <section class="screen screen--level hidden">
+        <h2>Флаг Франции</h2>
+
+        <div class="palette">
+          <button data-color="blue">Синий</button>
+          <button data-color="white">Белый</button>
+          <button data-color="red">Красный</button>
+        </div>
+
+        <div class="game-field"></div>
+      </section>
+      <section class="screen screen--settings hidden"></section>
+    </main>
+    <footer class="footer">
+      <div class="footer__content">
+        <span>© 2026 Pixel Calm</span>
+        <span class="footer__version">v0.1.0</span>
+        <div class="footer__links">
+          <a target="_blank" href="./privacy.html">Политика конфиденциальности</a>
+          <a target="_blank" href="./terms.html">Пользовательское соглашение</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+
+</html>
